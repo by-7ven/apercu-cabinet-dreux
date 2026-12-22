@@ -307,7 +307,7 @@ h3 { font-size: clamp(1.35rem, 2.3vw, 1.75rem); }
 .sommaire li + li { border-top: 1px solid var(--clair); }
 .liste-domaines li { border-top: 1px solid var(--clair); }
 .liste-domaines li:last-child { border-bottom: 1px solid var(--clair); }
-.liste-domaines a { min-height: 54px; font-size: 1.05rem; }
+
 
 .titre-page { padding-block: clamp(2.2rem, 5vw, 4.3rem); }
 .titre-page h1 { max-width: 22ch; margin-bottom: .32em; line-height: 1.11; }
@@ -325,10 +325,35 @@ h3 { font-size: clamp(1.35rem, 2.3vw, 1.75rem); }
 .parcours li + li { margin-top: 1rem; }
 .parcours p { margin-top: .25rem; }
 
-.reperes-avocate { max-width: 37rem; }
-.portrait { padding: 1.3rem; background: var(--clair); text-align: center; }
-.portrait img { margin-inline: auto; }
-.portrait figcaption { margin-top: .7rem; }
+.profil { grid-template-columns: 1.4fr 1fr; }
+.portrait {
+  display: grid;
+  place-items: center;
+  justify-self: center;
+  width: min(100%, 22rem);
+  aspect-ratio: 4 / 5;
+  padding: 1rem;
+  border: 1px solid #d5cfcc;
+  background: repeating-linear-gradient(45deg, #faf9f8 0 8px, #e1dcda 8px 9px);
+}
+.portrait figcaption {
+  padding: .8rem 1rem;
+  background: white;
+  text-align: center;
+  color: var(--gris);
+  font-size: .94rem;
+}
+.liste-domaines a::before { content: none; }
+.liste-domaines a { min-height: 64px; gap: 1.2rem; }
+.sections-filets h2[id^="d-"] {
+  display: flex;
+  align-items: center;
+  gap: .85rem;
+}
+.sections-filets h2 img { flex: none; width: clamp(2rem, 3vw, 2.65rem); }
+@media (max-width: 58rem) {
+  .portrait { width: min(100%, 17rem); }
+}
 .identite-visuelle { margin-top: 2.1rem; }
 .encart { padding: 1rem 1.1rem; background: var(--taupe); }
 details { border-block-end: 1px solid var(--clair); }
