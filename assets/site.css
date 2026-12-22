@@ -54,7 +54,9 @@ main { flex: 1; }
 img { display: block; max-width: 100%; height: auto; }
 a { color: var(--bordeaux); text-underline-offset: .2em; }
 a:hover { text-decoration-thickness: 2px; }
-address { font-style: normal; }
+address { font-style: normal; overflow-wrap: anywhere; }
+main, .champ, .coordonnees > a { min-width: 0; }
+h1, h2, summary { text-wrap: balance; }
 p { margin: 0 0 1rem; }
 p:last-child { margin-bottom: 0; }
 ul, ol { padding-inline-start: 1.4rem; }
@@ -63,7 +65,7 @@ figure { margin: 0; }
 h1, h2, h3 {
   margin: 0 0 .6em;
   color: var(--bordeaux);
-  font: 500 2.25rem/1.18 var(--serif);
+  font: 430 2.25rem/1.18 var(--serif);
   letter-spacing: -.035em;
   overflow-wrap: anywhere;
 }
@@ -169,23 +171,19 @@ h3 { font-size: clamp(1.35rem, 2.3vw, 1.75rem); }
 
 .accueil-grille {
   display: grid;
-  grid-template-columns: 1.12fr 1fr;
+  grid-template-columns: 1fr 1fr;
   gap: clamp(1.65rem, 5.1vw, 5rem);
   align-items: center;
   padding-block: clamp(3rem, 4.7vw, 5rem);
 }
 
-.accueil h1 { margin: 0; color: #292929; line-height: 1.16; font-size: clamp(2.4rem, 3.8vw, 3.5rem); }
-
-
+.accueil h1 { margin: 0; color: #292929; line-height: 1.16; font-size: clamp(2.4rem, 3.68vw, 3.34rem); }
 
 .presentation {
   max-width: 42ch;
   margin-bottom: 1.6rem;
   font-size: clamp(1rem, 1.35vw, 1.14rem);
 }
-
-
 
 .actions { display: flex; flex-wrap: wrap; gap: .65rem; }
 
@@ -225,9 +223,10 @@ h3 { font-size: clamp(1.35rem, 2.3vw, 1.75rem); }
 .accueil { background: #f7f6f5; }
 .illustration { position: relative; }
 .robe {
-  aspect-ratio: 1.21;
-  background: url("img/robe.png") 56% 55% / 195% auto no-repeat;
-  filter: grayscale(1);
+  width: 100%;
+  aspect-ratio: 1.29;
+  object-fit: cover;
+  object-position: 63% center;
 }
 .illustration::after {
   content: "";
@@ -247,7 +246,7 @@ h3 { font-size: clamp(1.35rem, 2.3vw, 1.75rem); }
 }
 .accueil h1 span {
   display: block;
-  font: 400 .76em/1.35 var(--serif);
+  font: 380 .74em/1.35 var(--serif);
   color: var(--bordeaux);
   margin: .15em 0 .58em;
 }
@@ -308,7 +307,6 @@ h3 { font-size: clamp(1.35rem, 2.3vw, 1.75rem); }
 .liste-domaines li { border-top: 1px solid var(--clair); }
 .liste-domaines li:last-child { border-bottom: 1px solid var(--clair); }
 
-
 .titre-page { padding-block: clamp(2.2rem, 5vw, 4.3rem); }
 .titre-page h1 { max-width: 22ch; margin-bottom: .32em; line-height: 1.11; }
 .titre-page p { max-width: 63ch; font-size: 1.1rem; }
@@ -344,7 +342,45 @@ h3 { font-size: clamp(1.35rem, 2.3vw, 1.75rem); }
   font-size: .94rem;
 }
 .liste-domaines a::before { content: none; }
-.liste-domaines a { min-height: 64px; gap: 1.2rem; }
+.liste-domaines a {
+  min-height: 86px;
+  gap: 1.25rem;
+  padding: .8rem .4rem;
+  font: 480 1.25rem/1.35 var(--serif);
+}
+.liste-domaines img { flex: none; }
+.liste-domaines small {
+  display: block;
+  margin-top: .25rem;
+  color: var(--gris);
+  font: 400 .95rem/1.5 "TeX Gyre Adventor", Arial, sans-serif;
+}
+.liste-domaines a:hover { background: var(--clair); text-decoration: none; }
+.situations { margin: 0; }
+.situations dt { margin-top: 1rem; font-weight: 700; }
+.situations dd { margin: .15rem 0 0; }
+.parcours li { position: relative; }
+.parcours li::before {
+  content: "";
+  position: absolute;
+  top: .55rem;
+  left: -1.48rem;
+  width: .56rem;
+  height: .56rem;
+  background: var(--bordeaux);
+  border-radius: 50%;
+}
+@media (min-width: 58.01rem) and (min-height: 32rem) {
+  .grille-interne > nav { position: sticky; top: 2rem; }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .bouton, .navigation a, .liste-domaines a {
+    transition: color .18s, background-color .18s;
+  }
+  .liste-domaines img { transition: transform .18s; }
+  .liste-domaines a:hover img { transform: translateY(-2px); }
+}
+
 .sections-filets h2[id^="d-"] {
   display: flex;
   align-items: center;
@@ -372,16 +408,6 @@ details > p { padding: 0 .85rem .8rem 1.15rem; }
 }
 .notes-acces { margin: 1.15rem 0; }
 .notes-acces li + li { margin-top: .55rem; }
-.plan {
-  display: grid;
-  justify-items: center;
-  gap: .65rem;
-  padding: 1.65rem .9rem;
-  border: 1px dashed var(--gris);
-  background: var(--clair);
-  color: var(--bordeaux);
-  text-align: center;
-}
 
 .rappel { padding: clamp(1.25rem, 4vw, 2.5rem); background: var(--clair); }
 .rappel form > .note { margin: 1.15rem 0 .55rem; }
@@ -409,7 +435,7 @@ input, select {
 .pied { border-top: 5px solid var(--bordeaux); padding-block: 2rem; background: #333; color: var(--blanc); }
 .pied-grille { display: grid; grid-template-columns: 1fr 1.15fr .76fr; gap: 1.15rem 1.35rem; }
 .pied-nom { color: var(--taupe); font: 600 1.3rem/1.2 var(--serif); }
-.pied a { display: flex; min-height: 44px; width: fit-content; align-items: center; color: var(--blanc); overflow-wrap: anywhere; }
+.pied a { max-width: 100%; display: flex; min-height: 44px; width: fit-content; align-items: center; color: var(--blanc); overflow-wrap: anywhere; }
 .pied :focus-visible { outline-color: var(--taupe); }
 
 @media (max-width: 58rem) {
@@ -418,26 +444,25 @@ input, select {
   .menu-bouton:not([hidden]) { display: inline-flex; }
   .navigation { flex: 1 0 100%; display: grid; gap: 0; }
   .navigation a { flex-direction: row; border-top: 1px solid var(--clair); padding-inline: .25rem; }
-  .accueil-grille { grid-template-columns: 1fr; padding-block: 2rem; }
+  .accueil-grille { grid-template-columns: minmax(0, 1fr); padding-block: 2rem; }
   .adresse-haut { display: none; }
   .bandeau { gap: .5rem; }
 
-  .illustration { width: calc(100% - 10px); max-width: 32rem; margin-bottom: .8rem; }
-  .robe { aspect-ratio: 1.8; background-position: 56% 52%; }
+  .illustration { width: calc(100% - 12px); max-width: 42rem; margin-bottom: .8rem; }
+  .robe { aspect-ratio: 1.6; object-position: 65% 30%; }
 
   .demo { font-size: .7rem; }
   .bandeau a { font-size: .83rem; }
   
   .deux-colonnes, .grille-interne, .contact-grille { grid-template-columns: 1fr; }
-  .pied-grille { grid-template-columns: 1fr 1fr; }
+  .pied-grille { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
 
 @media (max-width: 33rem) {
   .accueil h1 { font-size: clamp(1.75rem, 8vw, 2.55rem); }
   .presentation { margin-bottom: 1.05rem; }
   .accueil .bouton { width: 100%; }
-  .accueil-grille { gap: .7rem; }
-  .accueil-grille { padding-block: 1.7rem 1.3rem; }
+  .accueil-grille { gap: .7rem; padding-block: 1.7rem 1.3rem; }
   
   .reperes { grid-template-columns: 1fr; padding-block: .5rem; }
   .reperes > div { padding: .72rem 0; }

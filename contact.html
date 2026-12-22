@@ -42,7 +42,7 @@
     <header class="titre-page">
       <div class="cadre">
         <h1>Contact et accès</h1>
-        <p>Le cabinet vous reçoit sur rendez-vous en centre-ville de Dreux.</p>
+        <p>Pour convenir d’un rendez-vous, appelez le cabinet du lundi au vendredi de 8 h 30 à 19 h.</p>
       </div>
     </header>
     <div class="cadre section contact-grille">
@@ -58,21 +58,20 @@
         <section id="acces" aria-labelledby="s-acces">
           <h2 id="s-acces">Venir au cabinet</h2>
           <address>8-10 rue du Général de Gaulle<br>28100 Dreux</address>
-          <p>Du lundi au vendredi, de 8 h 30 à 19 h, sur rendez-vous.</p>
+          <p>Le cabinet se trouve en centre-ville, à proximité d’un parking public.</p>
           <ul class="notes-acces">
             <li>Adresse exacte à confirmer. Le registre SIRENE indique le n° 8.</li>
-            <li>Parking public à proximité. Nom du parking à préciser.</li>
             <li>Accès pour les personnes à mobilité réduite à confirmer.</li>
           </ul>
-          <div class="plan">
-            <img src="assets/img/adresse.svg" width="30" height="30" alt="">
-            <span>Emplacement réservé au plan d’accès</span>
-          </div>
+          <a class="bouton bouton-secondaire" href="https://www.openstreetmap.org/search?query=Rue%20du%20G%C3%A9n%C3%A9ral%20de%20Gaulle%2C%2028100%20Dreux%2C%20France" rel="noreferrer">
+            <img src="assets/img/adresse.svg" width="21" height="21" alt="">
+            Voir la rue sur OpenStreetMap
+          </a>
         </section>
       </div>
       <section class="rappel" id="demande" aria-labelledby="s-demande">
         <h2 id="s-demande">Demander un rappel</h2>
-        <p>Ce formulaire présente le parcours de demande de rendez-vous. <strong>Ne détaillez pas votre affaire et utilisez des coordonnées fictives.</strong></p>
+        <p>Ce formulaire de démonstration ne déclenche aucun rappel. <strong>Utilisez des coordonnées fictives et ne détaillez pas votre affaire.</strong></p>
         <noscript><p>Activez JavaScript pour essayer le formulaire de démonstration.</p></noscript>
         <div id="confirmation" class="confirmation" hidden>
           <h3 id="titre-confirmation" tabindex="-1">Démonstration : demande non envoyée</h3>
@@ -90,7 +89,7 @@
           <div class="champ">
             <label for="telephone">Téléphone</label>
             <input id="telephone" type="tel" required maxlength="32" autocomplete="off" aria-describedby="aide-telephone erreur-telephone">
-            <small id="aide-telephone">Exemple de numéro fictif 06 39 98 00 00</small>
+            <small id="aide-telephone">Exemple de saisie : 06 39 98 00 00</small>
             <span class="erreur" id="erreur-telephone"></span>
           </div>
           <div class="champ">

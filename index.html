@@ -7,6 +7,12 @@
   <meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self'; script-src 'self'; img-src 'self' data:; font-src 'self'; connect-src 'none'; form-action 'none'; base-uri 'none'; object-src 'none'">
   <title>Avocate à Dreux | Maître Caroline Vabre</title>
   <meta name="description" content="Maître Caroline Vabre, avocate en exercice individuel à Dreux. Coordonnées du cabinet, informations sur les consultations et demande de rappel de démonstration.">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="fr_FR">
+  <meta property="og:title" content="Maître Caroline Vabre · Avocate à Dreux">
+  <meta property="og:description" content="Proposition de refonte du site du cabinet. Maquette de démonstration à consulter sur mobile et ordinateur.">
+  <meta property="og:image" content="https://by-7ven.github.io/apercu-cabinet-dreux/assets/img/robe-et-dossier.jpg">
+  <meta property="og:image:alt" content="Illustration d’une robe d’avocat et d’un dossier sur un bureau">
   <link rel="icon" href="assets/img/logo-original.png" type="image/png">
   <link rel="stylesheet" href="assets/site.css">
   <script src="assets/site.js" defer></script>
@@ -62,7 +68,7 @@
       <div class="cadre accueil-grille">
         <div class="accueil-texte">
           <h1>Maître Caroline Vabre<span>Avocate à Dreux</span></h1>
-          <p class="presentation">Du premier conseil à la représentation en justice, Maître Vabre vous accompagne à chaque étape de votre dossier.</p>
+          <p class="presentation">Maître Vabre vous reçoit sur rendez-vous dans le centre de Dreux pour vous conseiller et défendre vos intérêts en justice.</p>
           <div class="actions">
             <a class="bouton bouton-principal" href="contact.html#demande">Demander un rendez-vous</a>
             <a class="bouton bouton-secondaire" href="tel:+33237424794" aria-label="Appeler le 02 37 42 47 94">
@@ -70,10 +76,10 @@
               <span>02 37 42 47 94</span>
             </a>
           </div>
-          <a class="parcours-lien" href="avocate.html">Découvrir son parcours</a>
+          <a class="parcours-lien" href="avocate.html">Découvrir le parcours de Maître Vabre</a>
         </div>
         <div class="illustration" aria-hidden="true">
-          <div class="robe"></div>
+          <img class="robe" src="assets/img/robe-et-dossier.jpg" width="1536" height="1024" fetchpriority="high" alt="">
         </div>
       </div>
     </section>
@@ -87,11 +93,11 @@
         </div>
         <div>
           <dt><img src="assets/img/horloge.svg" width="23" height="23" alt=""> Sur rendez-vous</dt>
-          <dd>Du lundi au vendredi<br>De 8 h 30 à 19 h</dd>
+          <dd>Du lundi au vendredi<br>De 8 h 30 à 19 h</dd>
         </div>
         <div>
           <dt><img src="assets/img/acces.svg" width="23" height="23" alt=""> Accès au cabinet</dt>
-          <dd><a href="contact.html#acces">Préparer votre visite</a></dd>
+          <dd><a href="contact.html#acces">Voir le plan et les accès</a></dd>
         </div>
       </dl>
     </section>
@@ -99,14 +105,14 @@
     <section class="cadre section deux-colonnes" aria-labelledby="interventions">
       <div>
         <h2 id="interventions">Domaines<br>d’intervention</h2>
-        <p class="note">Domaines issus des archives du cabinet, à confirmer.</p>
+        <p class="note">Activités présentées en 2020, à confirmer avec le cabinet.</p>
       </div>
       <ul class="sommaire liste-domaines">
-        <li><a href="domaines.html#famille"><img src="assets/img/droit-famille.svg" width="32" height="32" alt="">Droit de la famille</a></li>
-        <li><a href="domaines.html#civil"><img src="assets/img/droit-civil.svg" width="32" height="32" alt="">Droit civil et immobilier</a></li>
-        <li><a href="domaines.html#penal"><img src="assets/img/droit-penal.svg" width="32" height="32" alt="">Droit pénal</a></li>
-        <li><a href="domaines.html#commercial"><img src="assets/img/droit-commercial.svg" width="32" height="32" alt="">Droit commercial</a></li>
-        <li><a href="domaines.html#prejudice"><img src="assets/img/droit-prejudice.svg" width="32" height="32" alt="">Préjudice corporel</a></li>
+        <li><a href="domaines.html#famille"><img src="assets/img/droit-famille.svg" width="32" height="32" alt=""><span>Droit de la famille<small>Divorce, séparation, succession</small></span></a></li>
+        <li><a href="domaines.html#civil"><img src="assets/img/droit-civil.svg" width="32" height="32" alt=""><span>Droit civil et immobilier<small>Loyers impayés, copropriété, travaux</small></span></a></li>
+        <li><a href="domaines.html#penal"><img src="assets/img/droit-penal.svg" width="32" height="32" alt=""><span>Droit pénal<small>Convocation, infraction routière, partie civile</small></span></a></li>
+        <li><a href="domaines.html#commercial"><img src="assets/img/droit-commercial.svg" width="32" height="32" alt=""><span>Droit commercial<small>Facture impayée, bail commercial</small></span></a></li>
+        <li><a href="domaines.html#prejudice"><img src="assets/img/droit-prejudice.svg" width="32" height="32" alt=""><span>Préjudice corporel<small>Accident, réparation du dommage</small></span></a></li>
       </ul>
     </section>
 
@@ -114,7 +120,7 @@
       <div class="cadre section deux-colonnes">
         <h2 id="consultation">Préparer une consultation</h2>
         <div>
-          <p>Retrouvez les documents à apporter, les modalités d’honoraires et les questions à aborder lors du rendez-vous.</p>
+          <p>Vous avez reçu une convocation ou un courrier qui fixe un délai ? Gardez-le à portée de main lorsque vous appelez le cabinet.</p>
           <a class="bouton bouton-secondaire" href="honoraires.html">Honoraires et consultation</a>
         </div>
       </div>
