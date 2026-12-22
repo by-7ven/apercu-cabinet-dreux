@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self'; script-src 'self'; img-src 'self' data:; font-src 'self'; connect-src 'none'; form-action 'none'; base-uri 'none'; object-src 'none'">
+  <title>Contact et accès | Maître Caroline Vabre</title>
+  <meta name="description" content="Adresse, horaires, téléphone et accès du cabinet de Maître Caroline Vabre à Dreux. Formulaire local de demande de rappel en démonstration.">
+  <link rel="icon" href="assets/img/logo-original.png" type="image/png">
+  <link rel="stylesheet" href="assets/site.css">
+  <script src="assets/site.js" defer></script>
+</head>
+<body>
+  <a class="evitement" href="#contenu">Aller au contenu</a>
+  <header class="entete">
+    <div class="demo">
+      <div class="cadre bandeau">
+        <span>Maquette de démonstration</span>
+        <span class="adresse-haut">8-10 rue du Général de Gaulle, 28100 Dreux</span>
+        <a href="tel:+33237424794">02 37 42 47 94</a>
+      </div>
+    </div>
+    <div class="cadre entete-interieur">
+      <a class="signature" href="index.html">
+        <img src="assets/img/logo-original.png" width="427" height="272" alt="Maître Caroline Vabre, avocate à Dreux — Accueil">
+      </a>
+      <button class="menu-bouton" type="button" aria-expanded="false" aria-controls="navigation" hidden>
+        <span class="menu-symbole" aria-hidden="true"></span> Menu
+      </button>
+      <nav id="navigation" class="navigation" aria-label="Navigation principale">
+        <a href="index.html">Accueil</a>
+        <a href="avocate.html">L’avocate</a>
+        <a href="domaines.html">Domaines d’intervention</a>
+        <a href="honoraires.html">Honoraires</a>
+        <a href="contact.html" aria-current="page">Contact et accès</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="contenu" tabindex="-1">
+    <header class="titre-page">
+      <div class="cadre">
+        <h1>Contact et accès</h1>
+        <p>Le cabinet vous reçoit sur rendez-vous en centre-ville de Dreux.</p>
+      </div>
+    </header>
+    <div class="cadre section contact-grille">
+      <div class="contact-coordonnees">
+        <section aria-labelledby="joindre">
+          <h2 id="joindre">Joindre le cabinet</h2>
+          <div class="coordonnees">
+            <a class="bouton bouton-principal" href="tel:+33237424794">Appeler le 02 37 42 47 94</a>
+            <a href="mailto:contact@cabinet-vabre-avocats.fr">contact@cabinet-vabre-avocats.fr</a>
+          </div>
+          <p>Fax 09 70 61 74 31</p>
+        </section>
+        <section id="acces" aria-labelledby="s-acces">
+          <h2 id="s-acces">Venir au cabinet</h2>
+          <address>8-10 rue du Général de Gaulle<br>28100 Dreux</address>
+          <p>Du lundi au vendredi, de 8 h 30 à 19 h, sur rendez-vous.</p>
+          <ul class="notes-acces">
+            <li>Adresse exacte à confirmer. Le registre SIRENE indique le n° 8.</li>
+            <li>Parking public à proximité. Nom du parking à préciser.</li>
+            <li>Accès pour les personnes à mobilité réduite à confirmer.</li>
+          </ul>
+          <div class="plan">
+            <img src="assets/img/adresse.svg" width="30" height="30" alt="">
+            <span>Emplacement réservé au plan d’accès</span>
+          </div>
+        </section>
+      </div>
+      <section class="rappel" id="demande" aria-labelledby="s-demande">
+        <h2 id="s-demande">Demander un rappel</h2>
+        <p>Ce formulaire présente le parcours de demande de rendez-vous. <strong>Ne détaillez pas votre affaire et utilisez des coordonnées fictives.</strong></p>
+        <noscript><p>Activez JavaScript pour essayer le formulaire de démonstration.</p></noscript>
+        <div id="confirmation" class="confirmation" hidden>
+          <h3 id="titre-confirmation" tabindex="-1">Démonstration : demande non envoyée</h3>
+          <p>Vos saisies ont été effacées.</p>
+          <button class="bouton bouton-secondaire" id="recommencer" type="button">Essayer de nouveau</button>
+        </div>
+        <form id="formulaire" method="dialog" novalidate hidden>
+          <p class="note">Le nom et le téléphone sont obligatoires.</p>
+          <p class="resume-erreurs" id="resume-erreurs" aria-live="polite" aria-atomic="true"></p>
+          <div class="champ">
+            <label for="nom">Nom</label>
+            <input id="nom" type="text" required maxlength="100" autocomplete="off" aria-describedby="erreur-nom">
+            <span class="erreur" id="erreur-nom"></span>
+          </div>
+          <div class="champ">
+            <label for="telephone">Téléphone</label>
+            <input id="telephone" type="tel" required maxlength="32" autocomplete="off" aria-describedby="aide-telephone erreur-telephone">
+            <small id="aide-telephone">Exemple de numéro fictif 06 39 98 00 00</small>
+            <span class="erreur" id="erreur-telephone"></span>
+          </div>
+          <div class="champ">
+            <label for="courriel">E-mail (facultatif)</label>
+            <input id="courriel" type="email" maxlength="254" autocomplete="off" aria-describedby="erreur-courriel">
+            <span class="erreur" id="erreur-courriel"></span>
+          </div>
+          <div class="champ">
+            <label for="creneau">Préférence de rappel (facultative)</label>
+            <select id="creneau">
+              <option value="">Sans préférence</option>
+              <option value="matin">Le matin</option>
+              <option value="apres-midi">L’après-midi</option>
+            </select>
+          </div>
+          <p class="note">Les saisies restent dans cette page pendant l’essai. Elles ne sont ni transmises ni conservées par la maquette.</p>
+          <a class="lien-bloc" href="mentions-legales.html#donnees">Données personnelles du formulaire</a>
+          <button class="bouton bouton-principal" type="submit">Simuler la demande de rappel</button>
+        </form>
+      </section>
+    </div>
+  </main>
+
+  <footer class="pied">
+    <div class="cadre pied-grille">
+      <div>
+        <p class="pied-nom">Maître Caroline Vabre</p>
+        <p>Avocate en exercice individuel<br>Barreau d’inscription à confirmer</p>
+      </div>
+      <div>
+        <address>8-10 rue du Général de Gaulle<br>28100 Dreux</address>
+        <a href="tel:+33237424794">02 37 42 47 94</a>
+        <a href="mailto:contact@cabinet-vabre-avocats.fr">contact@cabinet-vabre-avocats.fr</a>
+      </div>
+      <div>
+        <a href="contact.html#demande">Demander un rendez-vous</a>
+        <a href="mentions-legales.html">Mentions légales</a>
+        <a href="mentions-legales.html#donnees">Données personnelles</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
