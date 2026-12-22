@@ -223,10 +223,9 @@ h3 { font-size: clamp(1.35rem, 2.3vw, 1.75rem); }
 .accueil { background: #f7f6f5; }
 .illustration { position: relative; }
 .robe {
-  width: 100%;
   aspect-ratio: 1.29;
-  object-fit: cover;
-  object-position: 63% center;
+  background: url("img/robe.png") 56% 55% / 195% auto no-repeat;
+  filter: grayscale(1);
 }
 .illustration::after {
   content: "";
@@ -449,7 +448,7 @@ input, select {
   .bandeau { gap: .5rem; }
 
   .illustration { width: calc(100% - 12px); max-width: 42rem; margin-bottom: .8rem; }
-  .robe { aspect-ratio: 1.6; object-position: 65% 30%; }
+  .robe { aspect-ratio: 1.6; background-position: 56% 52%; }
 
   .demo { font-size: .7rem; }
   .bandeau a { font-size: .83rem; }
